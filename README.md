@@ -1,9 +1,10 @@
 # inverse_kinematics_prediction
 
-Early experiments (spring 2025) toward learning inverse kinematics for
-robot arms. **This repository is archived.** The learned work continued in
-[generative-graphik](https://github.com/cjstahoviak/generative-graphik),
-a fork of GGIK with the GGIK+ changes and write-up.
+Supervised learning for inverse kinematics (March to April 2025, with
+Gabriel Urbaitis): predicting a robot arm's joint angles directly from its
+end-effector pose. Standalone work from before
+[GGIK+](https://github.com/cjstahoviak/generative-graphik), which took a
+different, generative approach.
 
 What is here:
 
@@ -14,7 +15,7 @@ What is here:
 | [notebooks/data_generator.ipynb](notebooks/data_generator.ipynb) | Builds `data/raw/dataset.csv`: 100,000 random configurations of a 4-joint arm with every joint's pose |
 | [notebooks/ik_testing.ipynb](notebooks/ik_testing.ipynb) | Runs the three solvers on one target and compares success, time and the pose reached |
 | [notebooks/visualize_arm_configuration.ipynb](notebooks/visualize_arm_configuration.ipynb) | Plots an arm configuration in 3D with Plotly |
-| [notebooks/model.ipynb](notebooks/model.ipynb) | An unfinished first pass at a graph network (PyTorch Geometric) |
+| [notebooks/model.ipynb](notebooks/model.ipynb) | A first learned model: a small graph network (PyTorch Geometric) trained to map the end-effector pose to joint angles. Unfinished, and not yet run |
 
 ## Setup
 
